@@ -1,6 +1,6 @@
 
 {
-	"blocked": false,
+	"blocked": true,
 	"min_build": null,
 	"message_ar": ""
 }
